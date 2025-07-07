@@ -1,7 +1,5 @@
 This is the default config. Each option is explained in the comments:
 
-You can also see the latest verion of the config [here](https://git.fpghoti.com/thmsdy/Biscuit/src/master/src/main/resources/config.properties).
-
 ```
 #This doesn't do anything, but is set by the program to help users identify the guild associated with the file
 Guild-Identifier = Main Config
